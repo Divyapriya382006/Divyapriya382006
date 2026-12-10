@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="378" viewBox="0 0 900 378" role="img">
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
+<linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#4c1d95"/><stop offset="1" stop-color="#C4B5FD"/></linearGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+    text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;fill:#EDE9FE}
+    .m{font-family:'Fira Code','SF Mono',Consolas,monospace}
+    .mut{fill:#8b7fa8}
+    .dot{animation:d 3s ease-in-out infinite}@keyframes d{50%{opacity:.6}}
+    </style>
+<rect width="900" height="378" rx="16" fill="#07040d"/>
+<line x1="50" y1="60" x2="50" y2="336" stroke="#4c1d95" stroke-width="2"/><circle class="dot" style="animation-delay:0.0s" cx="50" cy="46" r="26" fill="#6d28d9" filter="url(#glow)"/>
+<text x="50" y="51" text-anchor="middle" class="m" font-size="12" font-weight="700" style="fill:#fff">2026</text>
+<rect x="100" y="10" width="780" height="72" rx="10" fill="#0f0a1a" stroke="#2b1d47"/>
+<text x="120" y="34" font-size="15" font-weight="700">Wearable App Development Intern</text>
+<text x="120" y="52" class="m" font-size="11.5" style="fill:#8B5CF6">at Chakralaya Analytics · 05/2026 – present</text>
+<text x="120" y="70" class="m" font-size="10.5" style="fill:#8b7fa8">Wearable &amp; embedded systems: real-time IoT data, BLE, device connectivity.</text><circle class="dot" style="animation-delay:0.6s" cx="50" cy="138" r="26" fill="#6d28d9" filter="url(#glow)"/>
+<text x="50" y="143" text-anchor="middle" class="m" font-size="12" font-weight="700" style="fill:#fff">2026</text>
+<rect x="100" y="102" width="780" height="72" rx="10" fill="#0f0a1a" stroke="#2b1d47"/>
+<text x="120" y="126" font-size="15" font-weight="700">SDE Intern</text>
+<text x="120" y="144" class="m" font-size="11.5" style="fill:#8B5CF6">at Nexrova Pvt Ltd · 02/2026 – 05/2026</text>
+<text x="120" y="162" class="m" font-size="10.5" style="fill:#8b7fa8">Python, FastAPI, WebSockets, AWS.</text><circle class="dot" style="animation-delay:1.2s" cx="50" cy="230" r="26" fill="#6d28d9" filter="url(#glow)"/>
+<text x="50" y="235" text-anchor="middle" class="m" font-size="12" font-weight="700" style="fill:#fff">2025</text>
+<rect x="100" y="194" width="780" height="72" rx="10" fill="#0f0a1a" stroke="#2b1d47"/>
+<text x="120" y="218" font-size="15" font-weight="700">Computer Vision Intern</text>
+<text x="120" y="236" class="m" font-size="11.5" style="fill:#8B5CF6">at DRDO, Ministry of Defence · 05/2025 – 06/2025</text>
+<text x="120" y="254" class="m" font-size="10.5" style="fill:#8b7fa8">RetinaNet object detection.</text><circle class="dot" style="animation-delay:1.7999999999999998s" cx="50" cy="322" r="26" fill="#6d28d9" filter="url(#glow)"/>
+<text x="50" y="327" text-anchor="middle" class="m" font-size="12" font-weight="700" style="fill:#fff">2024</text>
+<rect x="100" y="286" width="780" height="72" rx="10" fill="#0f0a1a" stroke="#2b1d47"/>
+<text x="120" y="310" font-size="15" font-weight="700">Digital Marketing Intern</text>
+<text x="120" y="328" class="m" font-size="11.5" style="fill:#8B5CF6">at IIDE – The Digital School · 04/2024 – 05/2024</text>
+<text x="120" y="346" class="m" font-size="10.5" style="fill:#8b7fa8">First internship, before moving into engineering.</text>
+</svg>

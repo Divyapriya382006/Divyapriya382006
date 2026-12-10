@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img">
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
+<linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#4c1d95"/><stop offset="1" stop-color="#C4B5FD"/></linearGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+    text{font-family:'Inter','Segoe UI',Helvetica,Arial,sans-serif;fill:#EDE9FE}
+    .m{font-family:'Fira Code','SF Mono',Consolas,monospace}
+    .mut{fill:#8b7fa8}
+    
+    .xp{transform-box:fill-box;transform-origin:left;animation:fill 2.4s ease-out both}
+    @keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    .ring{transform-box:fill-box;transform-origin:center;animation:spin 24s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    
+    </style>
+<rect width="900" height="270" rx="16" fill="#07040d"/>
+<rect x="0" y="0" width="900" height="270" rx="12" fill="#0f0a1a" stroke="#2b1d47"/>
+<g transform="translate(55,45)">
+ <circle cx="105" cy="100" r="92" fill="none" stroke="#8B5CF6" stroke-width="2" class="ring" stroke-dasharray="6 8"/>
+ <circle cx="105" cy="100" r="78" fill="#07040d" stroke="#A855F7" stroke-width="3" filter="url(#glow)"/>
+ <text x="105" y="118" text-anchor="middle" font-size="52" font-weight="800" style="fill:url(#g)">DP</text>
+</g>
+<text x="330" y="40" class="m" font-size="12" font-weight="700" letter-spacing="2" style="fill:#C4B5FD">PLAYER STATUS</text>
+<text x="330" y="78" class="m" font-size="12" style="fill:#8b7fa8">NAME</text><text x="440" y="78" class="m" font-size="13" style="fill:#EDE9FE">Divya Priya</text><line x1="330" x2="860" y1="87" y2="87" stroke="#2b1d47"/><text x="330" y="105" class="m" font-size="12" style="fill:#8b7fa8">CLASS</text><text x="440" y="105" class="m" font-size="13" style="fill:#EDE9FE">Software Developer | AI Engineer</text><line x1="330" x2="860" y1="114" y2="114" stroke="#2b1d47"/><text x="330" y="132" class="m" font-size="12" style="fill:#8b7fa8">GUILD</text><text x="440" y="132" class="m" font-size="13" style="fill:#EDE9FE">VIT Chennai · B.Tech CSE (2024 – 2028)</text><line x1="330" x2="860" y1="141" y2="141" stroke="#2b1d47"/><text x="330" y="159" class="m" font-size="12" style="fill:#8b7fa8">INTERNING</text><text x="440" y="159" class="m" font-size="13" style="fill:#EDE9FE">Chakralaya Analytics (wearables)</text><line x1="330" x2="860" y1="168" y2="168" stroke="#2b1d47"/><text x="330" y="186" class="m" font-size="12" style="fill:#8b7fa8">QUEST</text><text x="440" y="186" class="m" font-size="13" style="fill:#EDE9FE">Secure GenAI CTI system: LangChain + LangGraph</text><line x1="330" x2="860" y1="195" y2="195" stroke="#2b1d47"/>
+<text x="330" y="250" class="m" font-size="12" style="fill:#C4B5FD">LV 5</text>
+<text x="370" y="250" class="m" font-size="12" style="fill:#8b7fa8">5 hackathon podiums · next level at 6</text>
+<rect x="330" y="220" width="530" height="12" rx="6" fill="#1a1230"/>
+<rect class="xp" x="330" y="220" width="442" height="12" rx="6" fill="url(#g)" filter="url(#glow)"/>
+
+</svg>
